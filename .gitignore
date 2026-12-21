@@ -1,0 +1,28 @@
+node_modules
+.next
+.env
+.env.local
+uploads/*
+!uploads/.gitkeep
+.DS_Store
+
+# Generated dependencies and build output
+**/node_modules/
+**/.next/
+**/dist/
+**/coverage/
+.vercel/
+
+# Environment files - keep examples only
+**/.env
+**/.env.*
+!**/.env.example
+
+# Uploaded user files
+**/uploads/*
+!**/uploads/.gitkeep
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

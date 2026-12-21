@@ -1,0 +1,30 @@
+export const ROLES = { ADMIN: "admin", OPERATOR: "operator", CUSTOMER: "customer" };
+
+export const REQUEST_STATUS = {
+  REQUESTED: "REQUESTED",
+  APPROVED: "APPROVED",
+  REJECTED: "REJECTED",
+  SCHEDULED: "SCHEDULED",
+  COLLECTED: "COLLECTED",
+  AWAITING_PAYMENT: "AWAITING_PAYMENT",
+  PAID: "PAID",
+  COMPLETED: "COMPLETED",
+  CANCELLED: "CANCELLED",
+};
+
+export const PAYMENT_STATUS = { UNPAID: "UNPAID", PENDING: "PENDING", PAID: "PAID", FAILED: "FAILED" };
+
+export const PROCESSING_STATUS = { PENDING: "PENDING", PROCESSED: "PROCESSED" };
+
+// Statuses where collection has NOT started yet
+export const BEFORE_COLLECTION = ["REQUESTED", "APPROVED", "SCHEDULED"];
+
+export const TIME_SLOTS = [
+  "08:00 AM - 10:00 AM",
+  "10:00 AM - 12:00 PM",
+  "12:00 PM - 02:00 PM",
+  "02:00 PM - 04:00 PM",
+  "04:00 PM - 06:00 PM",
+];
+
+export const MAX_WEIGHT_KG = 5000;

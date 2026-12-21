@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: false;
+}
+
+@plugin "daisyui/theme" {
+  name: "eco";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+  --color-base-100: #fbfaf5;
+  --color-base-200: #f2f1e8;
+  --color-base-300: #e3e2d5;
+  --color-base-content: #1d2a22;
+  --color-primary: #136f4a;
+  --color-primary-content: #f2fbf6;
+  --color-secondary: #6d5bd0;
+  --color-secondary-content: #ffffff;
+  --color-accent: #c3e55a;
+  --color-accent-content: #1f2a0b;
+  --color-neutral: #183326;
+  --color-neutral-content: #eaf3ec;
+  --color-info: #2f7fd8;
+  --color-info-content: #ffffff;
+  --color-success: #1f9d6b;
+  --color-success-content: #ffffff;
+  --color-warning: #e7a21b;
+  --color-warning-content: #2a1d00;
+  --color-error: #d64545;
+  --color-error-content: #ffffff;
+  --radius-selector: 0.6rem;
+  --radius-field: 0.6rem;
+  --radius-box: 1rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces Variable", ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-base-100 text-base-content antialiased;
+    font-family: var(--font-sans);
+  }
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .section {
+    @apply py-16 md:py-24;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-primary;
+  }
+  .h-section {
+    @apply font-display text-3xl font-semibold text-neutral md:text-4xl;
+  }
+  .card-soft {
+    @apply rounded-2xl border border-base-300 bg-base-100 shadow-[0_1px_0_rgba(0,0,0,0.02),0_8px_24px_-12px_rgba(19,111,74,0.18)];
+  }
+  .field-label {
+    @apply mb-1 block text-sm font-medium text-base-content/80;
+  }
+  .field-error {
+    @apply mt-1 text-xs text-error;
+  }
+  .table-wrap {
+    @apply w-full overflow-x-auto rounded-2xl border border-base-300 bg-base-100;
+  }
+}
+
+/* subtle leaf texture for hero / dark sections */
+.bg-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.chat-md p + p {
+  margin-top: 0.5rem;
+}
+.chat-md ul {
+  list-style: disc;
+  padding-left: 1.1rem;
+  margin: 0.35rem 0;
+}

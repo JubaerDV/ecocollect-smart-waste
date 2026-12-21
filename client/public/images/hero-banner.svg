@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-label="Waste collection truck picking up sorted recycling bins in a green city">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9f6dc"/>
+      <stop offset="1" stop-color="#fbfaf5"/>
+    </linearGradient>
+    <linearGradient id="truck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a8a5d"/>
+      <stop offset="1" stop-color="#136f4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="520" rx="36" fill="url(#sky)"/>
+  <circle cx="512" cy="104" r="46" fill="#f4d35e"/>
+  <circle cx="512" cy="104" r="70" fill="#f4d35e" opacity=".18"/>
+  <!-- skyline -->
+  <g fill="#cfe3c4">
+    <rect x="40" y="200" width="60" height="180" rx="4"/>
+    <rect x="108" y="150" width="70" height="230" rx="4"/>
+    <rect x="186" y="230" width="52" height="150" rx="4"/>
+    <rect x="420" y="190" width="64" height="190" rx="4"/>
+    <rect x="492" y="236" width="56" height="144" rx="4"/>
+    <rect x="556" y="170" width="50" height="210" rx="4"/>
+  </g>
+  <g fill="#fbfaf5" opacity=".9">
+    <rect x="122" y="170" width="12" height="14" rx="2"/><rect x="146" y="170" width="12" height="14" rx="2"/>
+    <rect x="122" y="198" width="12" height="14" rx="2"/><rect x="146" y="198" width="12" height="14" rx="2"/>
+    <rect x="434" y="210" width="12" height="14" rx="2"/><rect x="458" y="210" width="12" height="14" rx="2"/>
+    <rect x="434" y="238" width="12" height="14" rx="2"/><rect x="570" y="190" width="10" height="12" rx="2"/>
+    <rect x="54" y="220" width="10" height="12" rx="2"/><rect x="76" y="220" width="10" height="12" rx="2"/>
+  </g>
+  <!-- trees -->
+  <g>
+    <rect x="262" y="300" width="8" height="80" fill="#6b4a2b"/>
+    <circle cx="266" cy="290" r="34" fill="#7cb342"/>
+    <circle cx="246" cy="306" r="22" fill="#8bc34a"/>
+    <rect x="378" y="310" width="7" height="70" fill="#6b4a2b"/>
+    <circle cx="382" cy="300" r="28" fill="#5c9a2e"/>
+  </g>
+  <!-- road -->
+  <rect x="0" y="380" width="640" height="140" fill="#2f3b34"/>
+  <g stroke="#f4d35e" stroke-width="6" stroke-dasharray="34 26"><path d="M0 452h640"/></g>
+  <rect x="0" y="372" width="640" height="12" fill="#c9cdb9"/>
+  <!-- bins -->
+  <g>
+    <rect x="44" y="318" width="44" height="58" rx="6" fill="#2f7fd8"/><rect x="40" y="310" width="52" height="10" rx="4" fill="#1e5fa8"/>
+    <rect x="96" y="318" width="44" height="58" rx="6" fill="#e7a21b"/><rect x="92" y="310" width="52" height="10" rx="4" fill="#b97f10"/>
+    <rect x="148" y="318" width="44" height="58" rx="6" fill="#1f9d6b"/><rect x="144" y="310" width="52" height="10" rx="4" fill="#157a52"/>
+    <g fill="#fff"><path d="M66 336l7 10h-4v8h-6v-8h-4z"/><path d="M118 336l7 10h-4v8h-6v-8h-4z"/><path d="M170 336l7 10h-4v8h-6v-8h-4z"/></g>
+  </g>
+  <!-- truck -->
+  <g>
+    <rect x="300" y="318" width="210" height="96" rx="14" fill="url(#truck)"/>
+    <path d="M510 340h54l40 40v34H510z" fill="#183326"/>
+    <path d="M522 352h38l26 26h-64z" fill="#bfe3f2"/>
+    <rect x="316" y="334" width="178" height="18" rx="9" fill="#c3e55a"/>
+    <text x="405" y="392" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#f2fbf6">EcoCollect</text>
+    <circle cx="352" cy="420" r="24" fill="#1d2a22"/><circle cx="352" cy="420" r="10" fill="#c9cdb9"/>
+    <circle cx="556" cy="420" r="24" fill="#1d2a22"/><circle cx="556" cy="420" r="10" fill="#c9cdb9"/>
+    <path d="M300 340l-20-24 26-6z" fill="#0f5a3c"/>
+  </g>
+  <!-- floating recycle badge -->
+  <g transform="translate(250 96)">
+    <circle r="54" fill="#136f4a"/>
+    <circle r="54" fill="none" stroke="#c3e55a" stroke-width="4" stroke-dasharray="8 10"/>
+    <g fill="#c3e55a">
+      <path d="M-6-30l14 0 10 18-8 5-8-13-9 15-8-5z"/>
+      <path d="M24 4l7 12-10 18h-22v-9h16l-8-15 8-5z" />
+      <path d="M-22 26l-8-12 11-19 8 5-8 13h17v9z"/>
+    </g>
+  </g>
+  <!-- leaves -->
+  <g fill="#7cb342" opacity=".9">
+    <path d="M560 290c0-16 12-26 30-26 0 18-12 28-30 26z"/>
+    <path d="M70 130c0-14 10-22 26-22 0 15-10 24-26 22z"/>
+  </g>
+</svg>
