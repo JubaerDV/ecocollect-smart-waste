@@ -6,8 +6,19 @@ import { MongoClient, ObjectId } from "mongodb";
 
 // one MongoClient for the whole app (re-used in dev hot reload)
 const g = globalThis;
-const client = g._mongoClient || new MongoClient(process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/smart_waste");
-if (process.env.NODE_ENV !== "production") g._mongoClient = client;
+const client = g._mongoClient || new MongoClient(
+  process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/smart_waste",
+  {
+    maxPoolSize: 10,
+    minPoolSize: 0,
+    serverSelectionTimeoutMS: 15000,
+    connectTimeoutMS: 10000,
+    retryReads: true,
+  }
+);
+
+// Reuse the MongoDB client in both development and production.
+g._mongoClient = client;
 const db = client.db();
 
 const BD_PHONE = /^(?:\+?88)?01[3-9]\d{8}$/;
