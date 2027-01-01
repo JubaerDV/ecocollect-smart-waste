@@ -7,7 +7,8 @@ import { ROLE_HOME } from "./constants";
 export async function getSession() {
   try {
     return await auth.api.getSession({ headers: await headers() });
-  } catch {
+  } catch (error) {
+    console.error("[EcoCollect Auth] getSession failed:", error);
     return null;
   }
 }
